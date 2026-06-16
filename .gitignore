@@ -1,0 +1,17 @@
+# Build output
+target/
+*.class
+
+# Live data - do not upload to GitHub
+data/
+pdfs/
+
+# Excel exports
+*.xlsx
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
